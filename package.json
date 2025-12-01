@@ -1,0 +1,13 @@
+{
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "start": "node day1/day-1.js"
+  },
+  "dependencies": {
+    "fs": "^0.0.1-security"
+  },
+  "type": "module"
+}
